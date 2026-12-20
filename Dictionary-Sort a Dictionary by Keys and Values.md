@@ -30,9 +30,12 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+<img width="809" height="440" alt="image" src="https://github.com/user-attachments/assets/6ba0bd22-ddd0-48db-bc4b-28cbbcc73742" />
+
 
 ## Sample Output
+<img width="827" height="158" alt="image" src="https://github.com/user-attachments/assets/2ff9bf06-31b4-4fa2-a0bd-1bea6c18c439" />
+
 
 ## Result
 
