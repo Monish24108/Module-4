@@ -11,7 +11,8 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-<img width="424" height="174" alt="image" src="https://github.com/user-attachments/assets/d0628c5c-3eef-4224-8bc9-651cfe31048a" />
+<img width="351" height="199" alt="image" src="https://github.com/user-attachments/assets/cf39077c-9c2d-410c-857e-1298269fbca7" />
+
 
 
 ## Output
